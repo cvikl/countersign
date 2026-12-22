@@ -1,5 +1,7 @@
 # Countersign
 
-Codegeist 2026 submission.
+Atlassian Forge app for Jira (Codegeist 2026).
 
-- Deck: [docs/Countersign_Deck.pdf](docs/Countersign_Deck.pdf)
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
+- [Deck](docs/Countersign_Deck.pdf)
